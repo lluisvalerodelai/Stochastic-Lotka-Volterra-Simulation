@@ -43,5 +43,6 @@ python simulation.py
 ```
 
 This generates an animated visualization of the predator-prey dynamics.
+
 - `boids_simulation.gif` - Animated visualization of the simulation
 - `population_histories.png` - Population trends over time

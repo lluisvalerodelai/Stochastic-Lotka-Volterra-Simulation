@@ -16,11 +16,7 @@ import logging
 from colorama import Fore
 
 # depending on the execution style one or the other is needed
-try:
-    from backend.simulation.weather import SimpleWeather, get_weather_multiplier
-except ModuleNotFoundError:
-    from weather import SimpleWeather, get_weather_multiplier
-
+from weather import SimpleWeather, get_weather_multiplier
 
 class TileType(Enum):
     """
