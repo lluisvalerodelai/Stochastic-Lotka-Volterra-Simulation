@@ -1,0 +1,11 @@
+numpy>=1.24.0
+requests>=2.28.0
+matplotlib>=3.6.0
+flask>=3.0.3
+flask-cors>=6.0.1
+dotenv>= 0.9.9
+cattrs>=25.3.0
+attrs>=25.4.0
+pytest>=9.0.1
+noise
+colorama
